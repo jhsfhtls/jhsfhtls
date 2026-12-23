@@ -23,7 +23,7 @@
 
 I am an **Analytics Engineer and Business Intelligence Analyst** focused on turning operational, commercial, and financial data into reliable tables, automated ELT pipelines, and clear management reports.
 
-- **Career Progression:** I started in 2020 in operational control and service scheduling at **AEGEA Saneamento**, where building Excel and Power BI tracking tools to solve daily field bottlenecks led to **two internal promotions** into the dedicated Data & BI team (`Junior Analyst` in 2024, `Mid-level Analyst` in 2025), and subsequently to international Analytics Engineering consulting at **Indicium AI** in 2026.
+- **Career Progression:** I started in Nov 2020 as an apprentice in operational control and service scheduling at **Águas de Manaus / AEGEA Saneamento (Manaus Ambiental S.A.)**, transitioned to full-time CLT in Jan 2023, earned internal promotions into commercial and financial Data & BI roles in 2024–2025, and joined **Indicium AI (Indicium Tecnologia de Dados Ltda)** as an Analytics Engineer in Apr 2026.
 - **Core Stack:** `SQL` • `dbt` • `Databricks` • `Snowflake` • `BigQuery` • `Python` • `PySpark` • `Power BI (DAX, Power Query)` • `Power Automate` • `Git`
 - **Practical Impact:**
   - **Analytics Engineering (`Indicium AI`):** Develop, test, and document modular ELT models (`Staging` ➔ `Intermediate` ➔ `Star Schema Marts`) in `dbt`, `Snowflake`, and `Databricks`. Standardized dbt model templates, schema tests, and AI-assisted coding workflows to cut new pipeline delivery cycles from ~2 weeks to 3 days per sprint (~78% reduction) and reduced heavy SQL runtime execution by ~45%.
@@ -89,7 +89,7 @@ I am an **Analytics Engineer and Business Intelligence Analyst** focused on turn
 
 Sou **Engenheiro de Analytics e Analista de Business Intelligence**, focado em transformar dados operacionais, comerciais e financeiros em modelos dimensionais confiáveis, rotinas ELT automatizadas e painéis gerenciais claros.
 
-- **Trajetória:** Iniciei em 2020 no controle operacional e programação de serviços na **AEGEA Saneamento**. A criação de controles em Excel e Power BI para resolver gargalos das equipes de campo me levou a **duas promoções internas** para a área dedicada de Dados & BI (`Analista Júnior` em 2024 e `Analista Pleno` em 2025) e, em 2026, à consultoria de Analytics Engineering na **Indicium AI**.
+- **Trajetória:** Iniciei em nov/2020 como Jovem Aprendiz no controle operacional e programação de serviços na **Águas de Manaus / AEGEA Saneamento (Manaus Ambiental S.A.)**, fui efetivado CLT em jan/2023, conquistei promoções internas para atuação comercial e financeira com Dados & BI em 2024–2025 e entrei na **Indicium AI (Indicium Tecnologia de Dados Ltda)** como Engenheiro de Analytics em abr/2026.
 - **Stack Principal:** `SQL` • `dbt` • `Databricks` • `Snowflake` • `BigQuery` • `Python` • `PySpark` • `Power BI (DAX, Power Query)` • `Power Automate` • `Git`
 - **Entregas Práticas:**
   - **Analytics Engineering (`Indicium AI`):** Desenvolvimento, testes e documentação de modelos ELT modulares (`Staging` ➔ `Intermediate` ➔ `Marts em Star Schema`) em `dbt`, `Snowflake` e `Databricks`. Padronizei templates no dbt, testes de schema e fluxos de código assistidos por IA, reduzindo o tempo de desenvolvimento/refatoração de ~2 semanas para 3 dias por demanda (~78%) e o tempo de execução de queries pesadas em ~45%.
